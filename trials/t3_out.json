@@ -1,0 +1,290 @@
+{
+ "tool": "gltf-validator 2.0.0-dev.3.10",
+ "at": "2026-12-16T23:57:31.439Z",
+ "rows": [
+  {
+   "key": "icon-chip",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 18,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "icon-chip",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-chip",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-spark",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "icon-spark",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-spark",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-shield",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "icon-shield",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-shield",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-battery",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "icon-battery",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-battery",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-signal",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 4,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "icon-signal",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "icon-signal",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "geo-stack",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 4,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "geo-stack",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "geo-stack",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "device-phone",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 5,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "device-phone",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "device-phone",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "scene-cockpit",
+   "ver": "raw",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 20,
+   "codes": [],
+   "ext": []
+  },
+  {
+   "key": "scene-cockpit",
+   "ver": "q",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [],
+   "ext": [
+    "KHR_mesh_quantization"
+   ]
+  },
+  {
+   "key": "scene-cockpit",
+   "ver": "mo",
+   "errors": 0,
+   "warnings": 0,
+   "infos": 2,
+   "codes": [],
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ]
+  }
+ ],
+ "negative": [
+  {
+   "case": "截断 GLB（只留前 60%）",
+   "errors": 1,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [
+    "GLB_UNEXPECTED_END_OF_CHUNK_DATA"
+   ],
+   "ext": []
+  },
+  {
+   "case": "改写 accessor.count（+999，越界）",
+   "errors": 2,
+   "warnings": 0,
+   "infos": 0,
+   "codes": [
+    "ACCESSOR_TOO_LONG",
+    "MESH_PRIMITIVE_UNEQUAL_ACCESSOR_COUNT"
+   ],
+   "ext": []
+  }
+ ],
+ "summary": {
+  "files": 24,
+  "errorFiles": 0,
+  "warnFiles": 0
+ }
+}

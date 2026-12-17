@@ -1,0 +1,238 @@
+[
+ {
+  "ver": "raw",
+  "key": "icon-chip",
+  "ok": true,
+  "objects": 18,
+  "tris": 2216,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "raw",
+  "key": "icon-spark",
+  "ok": true,
+  "objects": 2,
+  "tris": 760,
+  "mats": [
+   "mat_accent",
+   "mat_base"
+  ]
+ },
+ {
+  "ver": "raw",
+  "key": "icon-shield",
+  "ok": true,
+  "objects": 2,
+  "tris": 568,
+  "mats": [
+   "mat_accent",
+   "mat_base"
+  ]
+ },
+ {
+  "ver": "raw",
+  "key": "icon-battery",
+  "ok": true,
+  "objects": 3,
+  "tris": 772,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "raw",
+  "key": "icon-signal",
+  "ok": true,
+  "objects": 4,
+  "tris": 1308,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "raw",
+  "key": "geo-stack",
+  "ok": true,
+  "objects": 4,
+  "tris": 1092,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "raw",
+  "key": "device-phone",
+  "ok": true,
+  "objects": 5,
+  "tris": 940,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "raw",
+  "key": "scene-cockpit",
+  "ok": true,
+  "objects": 20,
+  "tris": 3636,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "icon-chip",
+  "ok": true,
+  "objects": 18,
+  "tris": 2216,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "icon-spark",
+  "ok": true,
+  "objects": 2,
+  "tris": 760,
+  "mats": [
+   "mat_accent",
+   "mat_base"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "icon-shield",
+  "ok": true,
+  "objects": 2,
+  "tris": 568,
+  "mats": [
+   "mat_accent",
+   "mat_base"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "icon-battery",
+  "ok": true,
+  "objects": 3,
+  "tris": 772,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "icon-signal",
+  "ok": true,
+  "objects": 4,
+  "tris": 1308,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "geo-stack",
+  "ok": true,
+  "objects": 4,
+  "tris": 1092,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "device-phone",
+  "ok": true,
+  "objects": 5,
+  "tris": 940,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "q",
+  "key": "scene-cockpit",
+  "ok": true,
+  "objects": 20,
+  "tris": 3636,
+  "mats": [
+   "mat_accent",
+   "mat_base",
+   "mat_dark"
+  ]
+ },
+ {
+  "ver": "mo",
+  "key": "icon-chip",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ },
+ {
+  "ver": "mo",
+  "key": "icon-spark",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ },
+ {
+  "ver": "mo",
+  "key": "icon-shield",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ },
+ {
+  "ver": "mo",
+  "key": "icon-battery",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ },
+ {
+  "ver": "mo",
+  "key": "icon-signal",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ },
+ {
+  "ver": "mo",
+  "key": "geo-stack",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ },
+ {
+  "ver": "mo",
+  "key": "device-phone",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ },
+ {
+  "ver": "mo",
+  "key": "scene-cockpit",
+  "ok": false,
+  "err": "Error: Meshopt decoder library not found at /workspace/sidebiz-sites/17-3d-scene-icon-pack/trials/.venv/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshop"
+ }
+]

@@ -1,0 +1,1 @@
+window.BRANCH_NOTE={"n": "正常执行：脚本建模 → Blender 导出源文件版并出渲染图 → glTF-Transform 出量化版和压缩版 → Validator 与门禁读文件检查 → 人看渲染图 → 打包。", "t": "压缩没生效：Blender 勾选 Draco 不报错却没压缩（t1c），meshopt 桥接库也缺。门禁读文件里的扩展列表发现后，Blender 只出未压缩的源文件版，压缩全部交给 glTF-Transform。", "r": "门禁退回：某个资产超面数、超体积、材质名不规范，或人看渲染图觉得风格跑偏，只重做这一个资产，再走一遍检查，其他资产不动。"};

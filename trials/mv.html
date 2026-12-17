@@ -1,0 +1,5 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>model-viewer 加载测试</title>
+<script type="module" src="node_modules/@google/model-viewer/dist/model-viewer.min.js"></script></head><body>
+<model-viewer id="mv" src="../models/q/icon-spark.glb" camera-controls shadow-intensity="0.6" alt="AI 星芒图标" style="width:480px;height:360px"></model-viewer>
+<script>window.MV={loaded:false,err:null};const m=document.getElementById('mv');m.addEventListener('load',()=>{window.MV.loaded=true});m.addEventListener('error',e=>{window.MV.err=String(e.detail&&e.detail.type||'error')});</script>
+</body></html>

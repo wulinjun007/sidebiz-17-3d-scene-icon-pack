@@ -1,0 +1,192 @@
+{
+ "draco": {
+  "exportCallOk": true,
+  "bytes": 63140,
+  "rawBytes": 63140,
+  "extensionsUsed": [],
+  "compressed": false,
+  "note": "导出调用没有报错，但文件里没有 Draco 扩展：bpy 轮子缺 libbf_intern_draco_bridge.so，静默回退为未压缩"
+ },
+ "trimesh": {
+  "version": "5.2.5",
+  "rows": [
+   {
+    "key": "icon-chip",
+    "ver": "raw",
+    "tris": 2216,
+    "match": true,
+    "extents": [
+     2.2,
+     0.38,
+     2.2
+    ]
+   },
+   {
+    "key": "icon-chip",
+    "ver": "q",
+    "tris": 2216,
+    "match": true,
+    "extents": [
+     52427.201,
+     7865.6,
+     52427.201
+    ]
+   },
+   {
+    "key": "icon-spark",
+    "ver": "raw",
+    "tris": 760,
+    "match": true,
+    "extents": [
+     2.14,
+     0.26,
+     2.09
+    ]
+   },
+   {
+    "key": "icon-spark",
+    "ver": "q",
+    "tris": 760,
+    "match": true,
+    "extents": [
+     63486.469,
+     8517.305,
+     63486.469
+    ]
+   },
+   {
+    "key": "icon-shield",
+    "ver": "raw",
+    "tris": 568,
+    "match": true,
+    "extents": [
+     1.636,
+     0.34,
+     2.069
+    ]
+   },
+   {
+    "key": "icon-shield",
+    "ver": "q",
+    "tris": 568,
+    "match": true,
+    "extents": [
+     53620.244,
+     7863.723,
+     67808.056
+    ]
+   },
+   {
+    "key": "icon-battery",
+    "ver": "raw",
+    "tris": 772,
+    "match": true,
+    "extents": [
+     0.9,
+     0.45,
+     1.74
+    ]
+   },
+   {
+    "key": "icon-battery",
+    "ver": "q",
+    "tris": 772,
+    "match": true,
+    "extents": [
+     29488.0,
+     11795.2,
+     52427.201
+    ]
+   },
+   {
+    "key": "icon-signal",
+    "ver": "raw",
+    "tris": 1308,
+    "match": true,
+    "extents": [
+     1.733,
+     0.26,
+     1.358
+    ]
+   },
+   {
+    "key": "icon-signal",
+    "ver": "q",
+    "tris": 1308,
+    "match": true,
+    "extents": [
+     56798.532,
+     8519.422,
+     15553.857
+    ]
+   },
+   {
+    "key": "geo-stack",
+    "ver": "raw",
+    "tris": 1092,
+    "match": true,
+    "extents": [
+     1.5,
+     1.14,
+     1.096
+    ]
+   },
+   {
+    "key": "geo-stack",
+    "ver": "q",
+    "tris": 1092,
+    "match": true,
+    "extents": [
+     49150.5,
+     13106.8,
+     35902.274
+    ]
+   },
+   {
+    "key": "device-phone",
+    "ver": "raw",
+    "tris": 940,
+    "match": true,
+    "extents": [
+     0.82,
+     0.126,
+     1.64
+    ]
+   },
+   {
+    "key": "device-phone",
+    "ver": "q",
+    "tris": 940,
+    "match": true,
+    "extents": [
+     26873.04,
+     3273.44,
+     53737.88
+    ]
+   },
+   {
+    "key": "scene-cockpit",
+    "ver": "raw",
+    "tris": 3636,
+    "match": true,
+    "extents": [
+     4.0,
+     1.864,
+     2.35
+    ]
+   },
+   {
+    "key": "scene-cockpit",
+    "ver": "q",
+    "tris": 3636,
+    "match": true,
+    "extents": [
+     131068.0,
+     29435.342,
+     62252.801
+    ]
+   }
+  ],
+  "allMatch": true
+ }
+}

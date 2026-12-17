@@ -1,0 +1,77 @@
+{
+ "blender": "5.3.1",
+ "assets": [
+  {
+   "key": "icon-chip",
+   "zh": "AI 芯片图标",
+   "tris": 2216,
+   "bytes": 63140,
+   "sha256": "3232126a395602da",
+   "genSec": 0.14,
+   "renderSec": 0.7
+  },
+  {
+   "key": "icon-spark",
+   "zh": "AI 星芒图标",
+   "tris": 760,
+   "bytes": 13352,
+   "sha256": "141b9ed0cfd18f4b",
+   "genSec": 0.05,
+   "renderSec": 0.5
+  },
+  {
+   "key": "icon-shield",
+   "zh": "安全盾牌图标",
+   "tris": 568,
+   "bytes": 12292,
+   "sha256": "f0a87ae89c8ca63a",
+   "genSec": 0.06,
+   "renderSec": 0.5
+  },
+  {
+   "key": "icon-battery",
+   "zh": "电池充电图标",
+   "tris": 772,
+   "bytes": 20604,
+   "sha256": "7927fdba5cf53757",
+   "genSec": 0.06,
+   "renderSec": 0.6
+  },
+  {
+   "key": "icon-signal",
+   "zh": "连接信号图标",
+   "tris": 1308,
+   "bytes": 36196,
+   "sha256": "459be7765d4ce895",
+   "genSec": 0.07,
+   "renderSec": 0.5
+  },
+  {
+   "key": "geo-stack",
+   "zh": "抽象叠片几何",
+   "tris": 1092,
+   "bytes": 30724,
+   "sha256": "93f11dcdc9bfe015",
+   "genSec": 0.08,
+   "renderSec": 0.7
+  },
+  {
+   "key": "device-phone",
+   "zh": "手机设备模型",
+   "tris": 940,
+   "bytes": 27392,
+   "sha256": "2204c1962d62cac8",
+   "genSec": 0.08,
+   "renderSec": 0.5
+  },
+  {
+   "key": "scene-cockpit",
+   "zh": "HMI 座舱小样（无品牌）",
+   "tris": 3636,
+   "bytes": 107248,
+   "sha256": "c38f62ce0fa6ad90",
+   "genSec": 0.12,
+   "renderSec": 0.7
+  }
+ ]
+}

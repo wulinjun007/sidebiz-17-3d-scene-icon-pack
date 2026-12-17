@@ -1,0 +1,333 @@
+{
+ "queried_from": "2026-12-17 07:52:16",
+ "queried_to": "2026-12-17 07:54:59",
+ "tz": "Asia/Shanghai",
+ "candidates": [
+  {
+   "name": "mrdoob/three.js",
+   "found": true,
+   "stars": 121407,
+   "license": "MIT",
+   "archived": false,
+   "desc": "JavaScript 3D Library.",
+   "sha": "cfa0193a841a26a3d96a2398ee84d5cb3912a8df",
+   "commit_date": "2026-12-16T23:48:21Z",
+   "err": ""
+  },
+  {
+   "name": "donmccurdy/glTF-Transform",
+   "found": true,
+   "stars": 2177,
+   "license": "MIT",
+   "archived": false,
+   "desc": "glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.",
+   "sha": "c5cfdeb0d57162b4d920104d2e8c203331f2810b",
+   "commit_date": "2026-12-10T01:35:22Z",
+   "err": ""
+  },
+  {
+   "name": "KhronosGroup/glTF-Validator",
+   "found": true,
+   "stars": 502,
+   "license": "Apache-2.0",
+   "archived": false,
+   "desc": "Tool to validate glTF assets.",
+   "sha": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+   "commit_date": "2026-11-24T13:35:54Z",
+   "err": ""
+  },
+  {
+   "name": "blender/blender",
+   "found": true,
+   "stars": 23784,
+   "license": "NOASSERTION",
+   "archived": false,
+   "desc": "Official mirror of Blender",
+   "sha": "86caa76531cdae15431053aedb65e065c30f7df1",
+   "commit_date": "2026-12-16T20:37:49Z",
+   "err": ""
+  },
+  {
+   "name": "google/model-viewer",
+   "found": true,
+   "stars": 8403,
+   "license": "Apache-2.0",
+   "archived": false,
+   "desc": "Easily display interactive 3D models on the web and in AR! ",
+   "sha": "b4f3cd85088ddbc398179c85c15f94afb4494c17",
+   "commit_date": "2026-12-16T21:29:50Z",
+   "err": ""
+  },
+  {
+   "name": "zeux/meshoptimizer",
+   "found": true,
+   "stars": 9531,
+   "license": "MIT",
+   "archived": false,
+   "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+   "sha": "67a14bf4845963b35b67f857234ab3baf62260d9",
+   "commit_date": "2026-12-13T06:55:02Z",
+   "err": ""
+  },
+  {
+   "name": "KhronosGroup/KTX-Software",
+   "found": true,
+   "stars": 1429,
+   "license": "NOASSERTION",
+   "archived": false,
+   "desc": "KTX (Khronos Texture) Library and Tools",
+   "sha": "c14121faf4293446d3a97ec67510486b600427b3",
+   "commit_date": "2026-12-14T09:25:56Z",
+   "err": ""
+  },
+  {
+   "name": "pmndrs/react-three-fiber",
+   "found": true,
+   "stars": 34446,
+   "license": "MIT",
+   "archived": false,
+   "desc": "🇨🇭 A React renderer for Three.js",
+   "sha": "d23a8b4b6415ba8df3516a37d379c076c5343e28",
+   "commit_date": "2026-12-03T18:38:47Z",
+   "err": ""
+  },
+  {
+   "name": "pmndrs/drei",
+   "found": true,
+   "stars": 10287,
+   "license": "MIT",
+   "archived": false,
+   "desc": "🥉 useful helpers for react-three-fiber",
+   "sha": "cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823",
+   "commit_date": "2026-12-03T17:50:07Z",
+   "err": ""
+  },
+  {
+   "name": "pmndrs/gltfjsx",
+   "found": true,
+   "stars": 5909,
+   "license": "MIT",
+   "archived": false,
+   "desc": "🎮 Turns GLTFs into JSX components",
+   "sha": "f4fbfa2a19ffa7c05b1a93745da7b4a7abd497f4",
+   "commit_date": "2024-11-04T16:51:06Z",
+   "err": ""
+  },
+  {
+   "name": "splinetool/react-spline",
+   "found": true,
+   "stars": 1438,
+   "license": "MIT",
+   "archived": false,
+   "desc": "React component for Spline scenes.",
+   "sha": "0e93b105f2bbb4d0520bf6e98d20bfb650d36408",
+   "commit_date": "2026-11-05T16:58:52Z",
+   "err": ""
+  },
+  {
+   "name": "splinetool/runtime",
+   "found": false,
+   "license": null,
+   "desc": "",
+   "err": "search:ConnectorError: failed to search repositories with query 'repo:splinet commits:ConnectorError: failed to list commits: : GET https://api.github.com/r"
+  },
+  {
+   "name": "KhronosGroup/glTF-Blender-IO",
+   "found": true,
+   "stars": 1718,
+   "license": "Apache-2.0",
+   "archived": false,
+   "desc": "Blender glTF 2.0 importer and exporter",
+   "sha": "18ed65a97898dd0d45f31ffca26513cf3460c2a6",
+   "commit_date": "2026-12-15T18:48:33Z",
+   "err": ""
+  },
+  {
+   "name": "google/draco",
+   "found": true,
+   "stars": 7590,
+   "license": "Apache-2.0",
+   "archived": false,
+   "desc": "Draco is a library for compressing and decompressing 3D geometric meshes and point clouds. It is intended to improve the",
+   "sha": "d6c1acf366a9c8745e6f1e96d94c2ddcad279e21",
+   "commit_date": "2026-11-16T19:45:46Z",
+   "err": ""
+  },
+  {
+   "name": "mikedh/trimesh",
+   "found": true,
+   "stars": 3765,
+   "license": "MIT",
+   "archived": false,
+   "desc": "Python library for loading and using triangular meshes.",
+   "sha": "b185452cfbb1059bb17349df0f5f41c30d44d582",
+   "commit_date": "2026-12-12T16:07:21Z",
+   "err": ""
+  },
+  {
+   "name": "assimp/assimp",
+   "found": true,
+   "stars": 13393,
+   "license": "NOASSERTION",
+   "archived": false,
+   "desc": "The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats into one unified and clean data structure",
+   "sha": "3c9628a900af839f4b776ec9c0de3d87d704e4ae",
+   "commit_date": "2026-12-16T22:46:47Z",
+   "err": ""
+  },
+  {
+   "name": "BabylonJS/Babylon.js",
+   "found": true,
+   "stars": 26682,
+   "license": "Apache-2.0",
+   "archived": false,
+   "desc": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framew",
+   "sha": "dafb8b0a69d55f8f7d47bc295c11eeccddc3996c",
+   "commit_date": "2026-12-16T23:48:34Z",
+   "err": ""
+  },
+  {
+   "name": "playcanvas/engine",
+   "found": true,
+   "stars": 17513,
+   "license": "MIT",
+   "archived": false,
+   "desc": "Open-source web graphics engine built on WebGPU and WebGL2",
+   "sha": "a2a64d9dc5cb41fc69695c73eedb45a66d7ea687",
+   "commit_date": "2026-12-16T23:19:05Z",
+   "err": ""
+  },
+  {
+   "name": "f3d-app/f3d",
+   "found": true,
+   "stars": 5199,
+   "license": "BSD-3-Clause",
+   "archived": false,
+   "desc": "Fast and minimalist 3D viewer.",
+   "sha": "01b7b46e4e5f684f038da42b706658615128e5bc",
+   "commit_date": "2026-12-16T16:12:16Z",
+   "err": ""
+  },
+  {
+   "name": "KhronosGroup/glTF-Sample-Viewer",
+   "found": true,
+   "stars": 1499,
+   "license": "Apache-2.0",
+   "archived": false,
+   "desc": "Physically-Based Rendering in glTF 2.0 using WebGL",
+   "sha": "570195acbde2fa77c4647e0f54d3310b7a323a40",
+   "commit_date": "2026-12-13T18:48:12Z",
+   "err": ""
+  },
+  {
+   "name": "KhronosGroup/glTF-Sample-Assets",
+   "found": true,
+   "stars": 1210,
+   "license": null,
+   "archived": false,
+   "desc": "An assortment of assets that demonstrate features and capabilities of the glTF format",
+   "sha": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+   "commit_date": "2026-12-14T17:15:32Z",
+   "err": ""
+  },
+  {
+   "name": "pmndrs/postprocessing",
+   "found": true,
+   "stars": 3101,
+   "license": "Zlib",
+   "archived": false,
+   "desc": "A post processing library for three.js.",
+   "sha": "a1f103559d15cf56cbcbb15d4373711b09418f3f",
+   "commit_date": "2026-11-01T13:53:09Z",
+   "err": ""
+  },
+  {
+   "name": "lucide-icons/lucide",
+   "found": true,
+   "stars": 26548,
+   "license": "NOASSERTION",
+   "archived": false,
+   "desc": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vec",
+   "sha": "4efd7845f98665cbc764c055fa90f3ac526ffc90",
+   "commit_date": "2026-12-16T10:17:57Z",
+   "err": ""
+  },
+  {
+   "name": "gkjohnson/three-gpu-pathtracer",
+   "found": true,
+   "stars": 2171,
+   "license": "MIT",
+   "archived": false,
+   "desc": "Path tracing renderer and utilities for three.js built on top of three-mesh-bvh.",
+   "sha": "398074a75a0c3ea91d87579c518eb99082c49d4b",
+   "commit_date": "2026-12-09T22:53:57Z",
+   "err": ""
+  },
+  {
+   "name": "aframevr/aframe",
+   "found": true,
+   "stars": 17746,
+   "license": "MIT",
+   "archived": false,
+   "desc": ":a: Web framework for building virtual reality experiences.",
+   "sha": "022bcc5f6eef09ff60d3f2110604c78cae0cd5b1",
+   "commit_date": "2026-07-13T15:27:05Z",
+   "err": ""
+  },
+  {
+   "name": "pmndrs/three-stdlib",
+   "found": true,
+   "stars": 863,
+   "license": "MIT",
+   "archived": false,
+   "desc": "📚 Stand-alone library of threejs examples designed to run without transpilation in node & browser",
+   "sha": "e0e835a267afd01d318c5ea532732af0235872da",
+   "commit_date": "2026-06-26T20:07:07Z",
+   "err": ""
+  },
+  {
+   "name": "KhronosGroup/glTF",
+   "found": true,
+   "stars": 7924,
+   "license": "NOASSERTION",
+   "archived": false,
+   "desc": "glTF – Runtime 3D Asset Delivery",
+   "sha": "5fee79829eb718a9a62c5913de82ef0b02f81f05",
+   "commit_date": "2026-12-08T17:42:55Z",
+   "err": ""
+  },
+  {
+   "name": "godotengine/godot",
+   "found": true,
+   "stars": 122282,
+   "license": "MIT",
+   "archived": false,
+   "desc": "Godot Engine – Multi-platform 2D and 3D game engine",
+   "sha": "4e91a806c8bd3b28659ab27f64f79a7e8697b58c",
+   "commit_date": "2026-12-16T15:32:12Z",
+   "err": ""
+  },
+  {
+   "name": "pmndrs/react-three-next",
+   "found": true,
+   "stars": 2894,
+   "license": "MIT",
+   "archived": false,
+   "desc": "React Three Fiber, Threejs, Nextjs starter",
+   "sha": "bb29a61949601e1c563688faf33a12d062ec3710",
+   "commit_date": "2024-04-21T14:25:32Z",
+   "err": ""
+  },
+  {
+   "name": "BabylonJS/Exporters",
+   "found": true,
+   "stars": 709,
+   "license": "NOASSERTION",
+   "archived": false,
+   "desc": "Exporters for Babylon.js and gltf file formats",
+   "sha": "79f60005bd705c5d967dbdd82e2507320918d387",
+   "commit_date": "2026-12-03T18:57:35Z",
+   "err": ""
+  }
+ ]
+}

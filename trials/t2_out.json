@@ -1,0 +1,263 @@
+{
+ "tool": "@gltf-transform 4.5.1 + meshoptimizer 1.3.0",
+ "at": "2026-12-16T23:57:39.758Z",
+ "assets": [
+  {
+   "key": "icon-chip",
+   "drawCalls": 18,
+   "drawCallsJoined": 3,
+   "trisJoined": 2216,
+   "rawBytes": 63140,
+   "qBytes": 17460,
+   "moBytes": 14528,
+   "tris": 2216,
+   "trisQ": 2216,
+   "trisMo": 2216,
+   "verts": 1445,
+   "vertsAfter": 1445,
+   "materials": [
+    "mat_accent",
+    "mat_base",
+    "mat_dark"
+   ],
+   "textures": 0,
+   "ms": 62,
+   "shaQ": "0de5074c5a586235",
+   "shaMo": "1d8cce2e9e63b965",
+   "blenderTrisMatch": true
+  },
+  {
+   "key": "icon-spark",
+   "drawCalls": 2,
+   "drawCallsJoined": 2,
+   "trisJoined": 760,
+   "rawBytes": 13352,
+   "qBytes": 10492,
+   "moBytes": 8016,
+   "tris": 760,
+   "trisQ": 760,
+   "trisMo": 760,
+   "verts": 384,
+   "vertsAfter": 384,
+   "materials": [
+    "mat_accent",
+    "mat_base"
+   ],
+   "textures": 0,
+   "ms": 8,
+   "shaQ": "caa8e97df8c72fe7",
+   "shaMo": "7cf0f097f42c0c61",
+   "blenderTrisMatch": true
+  },
+  {
+   "key": "icon-shield",
+   "drawCalls": 2,
+   "drawCallsJoined": 2,
+   "trisJoined": 568,
+   "rawBytes": 12292,
+   "qBytes": 10192,
+   "moBytes": 7236,
+   "tris": 568,
+   "trisQ": 568,
+   "trisMo": 568,
+   "verts": 288,
+   "vertsAfter": 288,
+   "materials": [
+    "mat_accent",
+    "mat_base"
+   ],
+   "textures": 0,
+   "ms": 6,
+   "shaQ": "f2f89fa63856ad9f",
+   "shaMo": "0797a37493c1a988",
+   "blenderTrisMatch": true
+  },
+  {
+   "key": "icon-battery",
+   "drawCalls": 3,
+   "drawCallsJoined": 3,
+   "trisJoined": 772,
+   "rawBytes": 20604,
+   "qBytes": 14604,
+   "moBytes": 10452,
+   "tris": 772,
+   "trisQ": 772,
+   "trisMo": 772,
+   "verts": 437,
+   "vertsAfter": 437,
+   "materials": [
+    "mat_accent",
+    "mat_base",
+    "mat_dark"
+   ],
+   "textures": 0,
+   "ms": 10,
+   "shaQ": "2bf511f6bfd6ba33",
+   "shaMo": "236574d5b51a6634",
+   "blenderTrisMatch": true
+  },
+  {
+   "key": "icon-signal",
+   "drawCalls": 4,
+   "drawCallsJoined": 3,
+   "trisJoined": 1308,
+   "rawBytes": 36196,
+   "qBytes": 22644,
+   "moBytes": 15120,
+   "tris": 1308,
+   "trisQ": 1308,
+   "trisMo": 1308,
+   "verts": 817,
+   "vertsAfter": 817,
+   "materials": [
+    "mat_accent",
+    "mat_base",
+    "mat_dark"
+   ],
+   "textures": 0,
+   "ms": 12,
+   "shaQ": "067ec00328ffd4e8",
+   "shaMo": "4e10ef0bed427f46",
+   "blenderTrisMatch": true
+  },
+  {
+   "key": "geo-stack",
+   "drawCalls": 4,
+   "drawCallsJoined": 3,
+   "trisJoined": 1092,
+   "rawBytes": 30724,
+   "qBytes": 18408,
+   "moBytes": 14020,
+   "tris": 1092,
+   "trisQ": 1092,
+   "trisMo": 1092,
+   "verts": 668,
+   "vertsAfter": 668,
+   "materials": [
+    "mat_accent",
+    "mat_base",
+    "mat_dark"
+   ],
+   "textures": 0,
+   "ms": 9,
+   "shaQ": "2326e477d8330511",
+   "shaMo": "48fcc97fcc0a65e7",
+   "blenderTrisMatch": true
+  },
+  {
+   "key": "device-phone",
+   "drawCalls": 5,
+   "drawCallsJoined": 3,
+   "trisJoined": 940,
+   "rawBytes": 27392,
+   "qBytes": 15536,
+   "moBytes": 11296,
+   "tris": 940,
+   "trisQ": 940,
+   "trisMo": 940,
+   "verts": 577,
+   "vertsAfter": 577,
+   "materials": [
+    "mat_accent",
+    "mat_base",
+    "mat_dark"
+   ],
+   "textures": 0,
+   "ms": 9,
+   "shaQ": "06bc20ee1be5bb97",
+   "shaMo": "cd6fdd21630805b5",
+   "blenderTrisMatch": true
+  },
+  {
+   "key": "scene-cockpit",
+   "drawCalls": 20,
+   "drawCallsJoined": 3,
+   "trisJoined": 3636,
+   "rawBytes": 107248,
+   "qBytes": 60396,
+   "moBytes": 44220,
+   "tris": 3636,
+   "trisQ": 3636,
+   "trisMo": 3636,
+   "verts": 2294,
+   "vertsAfter": 2294,
+   "materials": [
+    "mat_accent",
+    "mat_base",
+    "mat_dark"
+   ],
+   "textures": 0,
+   "ms": 33,
+   "shaQ": "007dfd0a43f2af56",
+   "shaMo": "eb003497328a1197",
+   "blenderTrisMatch": true
+  }
+ ],
+ "total": {
+  "raw": 310948,
+  "q": 169732,
+  "mo": 124888,
+  "tris": 11292,
+  "qPct": 45.4,
+  "moPct": 59.8
+ },
+ "inspectSample": [
+  {
+   "name": "Cube.003",
+   "mode": [
+    "TRIANGLES"
+   ],
+   "meshPrimitives": 1,
+   "glPrimitives": 188,
+   "vertices": 115,
+   "indices": [
+    "u16"
+   ],
+   "attributes": [
+    "NORMAL:f32",
+    "POSITION:f32",
+    "TEXCOORD_0:f32"
+   ],
+   "instances": 1,
+   "size": 4808
+  },
+  {
+   "name": "Cube.002",
+   "mode": [
+    "TRIANGLES"
+   ],
+   "meshPrimitives": 1,
+   "glPrimitives": 188,
+   "vertices": 115,
+   "indices": [
+    "u16"
+   ],
+   "attributes": [
+    "NORMAL:f32",
+    "POSITION:f32",
+    "TEXCOORD_0:f32"
+   ],
+   "instances": 1,
+   "size": 4808
+  },
+  {
+   "name": "Cylinder.001",
+   "mode": [
+    "TRIANGLES"
+   ],
+   "meshPrimitives": 1,
+   "glPrimitives": 188,
+   "vertices": 132,
+   "indices": [
+    "u16"
+   ],
+   "attributes": [
+    "NORMAL:f32",
+    "POSITION:f32",
+    "TEXCOORD_0:f32"
+   ],
+   "instances": 1,
+   "size": 5352
+  }
+ ]
+}
