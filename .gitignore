@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+trials/.venv/
+trials/node_modules/
+node_modules/

@@ -248,9 +248,11 @@ def page():
             pg(risks_html, "risks"), pg(models_html, "models"), pg(rounds_html, "rounds"),
             pg(H(dict(no="10", title="验证与证据口径", lead="本页所有数字的出处和检查方式。")) + verify_html(), "verify")]
     return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>17 · 轻量 3D 交互场景与科技感图标资产包</title>
+<title>制作档案｜Plaster Studio · 轻量 3D 图标资产包</title>
 <meta name="description" content="Blender 脚本自制的 8 个轻量 3D 资产：三种 GLB 版本、面数体积门禁、glTF-Validator 校验，附 3D 预览台和 20 个 GitHub 项目核验。">
-<link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css"></head><body>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css">
+<style>.archive-top{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 20px;background:#232325;color:#f6f5f1;font:600 13px/1.4 var(--sans)}.archive-top a{color:#a8dc1e;text-decoration:none}.archive-top span{color:#b9b7b2;font-weight:500}</style></head><body>
+<a class="archive-top" href="./"><span aria-hidden="true">← 返回 Plaster Studio</span><span>完整制作档案 · 研究长文</span></a>
 <a class="skip" href="#tool">跳到预览台</a>
 <main>
 {"".join(body)}
@@ -263,7 +265,7 @@ def a11y(h):
     h = h.replace('<div class="svgwrap">', '<div class="svgwrap" tabindex="0" role="region" aria-label="三分支图，可横向滚动">')
     h = h.replace('<pre id="pvEmbed" class="code" tabindex="0">', '<pre id="pvEmbed" class="code" tabindex="0" role="region" aria-label="嵌入代码">')
     return h
-(ROOT/"index.html").write_text(a11y(page()), encoding="utf-8")
+(ROOT/"research.html").write_text(a11y(page()), encoding="utf-8")
 
 md = ["# 方向 17｜Blender / Spline 轻量 3D 交互场景与科技感图标资产包 — 完整报告", "", "在线：https://wulinjun007.github.io/sidebiz-17-3d-scene-icon-pack/", "", "> 资产全部由脚本自制。「实测通过」只指开源工具在本机跑过。价格与阈值为建议值或假设。", ""]
 def md_blocks(bs):
@@ -291,4 +293,4 @@ md += ["", "## 08 思维模型", ""] + [f"{i+1}. **{a}**：{b}（{c}）" for i, 
 md += ["", "## 09 去 AI 味", ""] + [f"- R{x['r']} {x['title']}：{x['found']} → {x['change']}（{x['result']}）" for x in ROUNDS]
 md += ["", "## 10 验证", "", "见页面 #verify；所有时间为上海时间。"]
 (ROOT/"report.md").write_text("\n".join(md), encoding="utf-8")
-print("built", len(repos), "top3", [r["name"] for r in repos[:3]], len((ROOT/"index.html").read_text()), "rounds", len(ROUNDS))
+print("built", len(repos), "top3", [r["name"] for r in repos[:3]], len((ROOT/"research.html").read_text()), "rounds", len(ROUNDS))
