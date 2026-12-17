@@ -1,0 +1,486 @@
+{
+ "at": "2026-12-17T00:17:01.551Z",
+ "base": "https://wulinjun007.github.io/sidebiz-17-3d-scene-icon-pack/",
+ "summary": {
+  "checks": 18,
+  "passed": 18,
+  "axe": {
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0
+  },
+  "loads": 24,
+  "parseMsMedian": 1
+ },
+ "checks": [
+  {
+   "name": "WebGL 预览台初始化并加载默认资产",
+   "pass": true,
+   "info": "{\"key\":\"icon-chip\",\"ver\":\"q\",\"tris\":2216,\"verts\":1445,\"meshes\":18,\"materials\":[\"mat_accent\",\"mat_base\",\"mat_dark\"],\"bytes\":17460,\"parseMs\":5,\"drawCalls\":20,\"size\":[2.2,0.38,2.2],\"ext\":[\"KHR_mesh_quantization\"]}"
+  },
+  {
+   "name": "24 次加载：面数、字节数与清单一致",
+   "pass": true,
+   "info": "24/24"
+  },
+  {
+   "name": "量化版含 KHR_mesh_quantization、压缩版含 EXT_meshopt_compression",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "画布有内容（非空白）",
+   "pass": true,
+   "info": "{\"mean\":226.2584918478261,\"colors\":39}"
+  },
+  {
+   "name": "切到「座舱夜间」画面明显变暗",
+   "pass": true,
+   "info": "226.3 → 27.4"
+  },
+  {
+   "name": "切到「轮廓逆光」画面亮度变化",
+   "pass": true,
+   "info": "226.3 → 222.2"
+  },
+  {
+   "name": "夜间主题强调色自发光",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "悬停拾取到部件并显示名称与面数",
+   "pass": true,
+   "info": "悬停：floor · mat_base · 188 面"
+  },
+  {
+   "name": "键盘方向键旋转视角（画面变化）",
+   "pass": true,
+   "info": "226.24 → 228.95"
+  },
+  {
+   "name": "下载 3 个版本 GLB：SHA-256 与清单一致，页面也显示一致",
+   "pass": true,
+   "info": "[{\"v\":\"q\",\"name\":\"scene-cockpit-q.glb\",\"bytes\":60396,\"ok\":true,\"magic\":\"glTF\"},{\"v\":\"mo\",\"name\":\"scene-cockpit-mo.glb\",\"bytes\":44220,\"ok\":true,\"magic\":\"glTF\"},{\"v\":\"raw\",\"name\":\"scene-cockpit.glb\",\"bytes\":107248,\"ok\":true,\"magic\":\"glTF\"}]"
+  },
+  {
+   "name": "8 个资产进包门禁全部通过（每个 5 项）",
+   "pass": true,
+   "info": "[[\"icon-chip\",5,0],[\"icon-spark\",5,0],[\"icon-shield\",5,0],[\"icon-battery\",5,0],[\"icon-signal\",5,0],[\"geo-stack\",5,0],[\"device-phone\",5,0],[\"scene-cockpit\",5,0]]"
+  },
+  {
+   "name": "嵌入代码随版本变化（量化版给 model-viewer，压缩版给 meshopt 解码器）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "三分支图切换说明",
+   "pass": true,
+   "info": "压缩没生效：Blender 勾选 Draco 不报错却没压缩（t1c），mesh"
+  },
+  {
+   "name": "页面无脚本错误",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "axe 无 critical / serious 违规",
+   "pass": true,
+   "info": "{\"c\":{\"critical\":0,\"serious\":0,\"moderate\":0,\"minor\":0},\"ids\":[]}"
+  },
+  {
+   "name": "axe 反向对照：插入无 alt 图片会被报出",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "手机 390 px：无横向溢出，画布宽度 ≥ 300 px",
+   "pass": true,
+   "info": "{\"sw\":390,\"cw\":318,\"btn\":148.84375}"
+  },
+  {
+   "name": "model-viewer 4.4.0 加载量化版 icon-spark（load 事件、loaded=true）",
+   "pass": true,
+   "info": "{\"loaded\":true,\"err\":null,\"ver\":\"defined\",\"loadedProp\":true}"
+  }
+ ],
+ "loads": [
+  {
+   "key": "icon-chip",
+   "ver": "raw",
+   "tris": 2216,
+   "want": 2216,
+   "bytes": 63140,
+   "wantBytes": 63140,
+   "ext": [],
+   "ms": 2,
+   "dc": 37
+  },
+  {
+   "key": "icon-chip",
+   "ver": "q",
+   "tris": 2216,
+   "want": 2216,
+   "bytes": 17460,
+   "wantBytes": 17460,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 37
+  },
+  {
+   "key": "icon-chip",
+   "ver": "mo",
+   "tris": 2216,
+   "want": 2216,
+   "bytes": 14528,
+   "wantBytes": 14528,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 2,
+   "dc": 37
+  },
+  {
+   "key": "icon-spark",
+   "ver": "raw",
+   "tris": 760,
+   "want": 760,
+   "bytes": 13352,
+   "wantBytes": 13352,
+   "ext": [],
+   "ms": 0,
+   "dc": 5
+  },
+  {
+   "key": "icon-spark",
+   "ver": "q",
+   "tris": 760,
+   "want": 760,
+   "bytes": 10492,
+   "wantBytes": 10492,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 5
+  },
+  {
+   "key": "icon-spark",
+   "ver": "mo",
+   "tris": 760,
+   "want": 760,
+   "bytes": 8016,
+   "wantBytes": 8016,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 5
+  },
+  {
+   "key": "icon-shield",
+   "ver": "raw",
+   "tris": 568,
+   "want": 568,
+   "bytes": 12292,
+   "wantBytes": 12292,
+   "ext": [],
+   "ms": 1,
+   "dc": 5
+  },
+  {
+   "key": "icon-shield",
+   "ver": "q",
+   "tris": 568,
+   "want": 568,
+   "bytes": 10192,
+   "wantBytes": 10192,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 2,
+   "dc": 5
+  },
+  {
+   "key": "icon-shield",
+   "ver": "mo",
+   "tris": 568,
+   "want": 568,
+   "bytes": 7236,
+   "wantBytes": 7236,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 5
+  },
+  {
+   "key": "icon-battery",
+   "ver": "raw",
+   "tris": 772,
+   "want": 772,
+   "bytes": 20604,
+   "wantBytes": 20604,
+   "ext": [],
+   "ms": 1,
+   "dc": 7
+  },
+  {
+   "key": "icon-battery",
+   "ver": "q",
+   "tris": 772,
+   "want": 772,
+   "bytes": 14604,
+   "wantBytes": 14604,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 7
+  },
+  {
+   "key": "icon-battery",
+   "ver": "mo",
+   "tris": 772,
+   "want": 772,
+   "bytes": 10452,
+   "wantBytes": 10452,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 7
+  },
+  {
+   "key": "icon-signal",
+   "ver": "raw",
+   "tris": 1308,
+   "want": 1308,
+   "bytes": 36196,
+   "wantBytes": 36196,
+   "ext": [],
+   "ms": 1,
+   "dc": 9
+  },
+  {
+   "key": "icon-signal",
+   "ver": "q",
+   "tris": 1308,
+   "want": 1308,
+   "bytes": 22644,
+   "wantBytes": 22644,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 9
+  },
+  {
+   "key": "icon-signal",
+   "ver": "mo",
+   "tris": 1308,
+   "want": 1308,
+   "bytes": 15120,
+   "wantBytes": 15120,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 9
+  },
+  {
+   "key": "geo-stack",
+   "ver": "raw",
+   "tris": 1092,
+   "want": 1092,
+   "bytes": 30724,
+   "wantBytes": 30724,
+   "ext": [],
+   "ms": 1,
+   "dc": 9
+  },
+  {
+   "key": "geo-stack",
+   "ver": "q",
+   "tris": 1092,
+   "want": 1092,
+   "bytes": 18408,
+   "wantBytes": 18408,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 9
+  },
+  {
+   "key": "geo-stack",
+   "ver": "mo",
+   "tris": 1092,
+   "want": 1092,
+   "bytes": 14020,
+   "wantBytes": 14020,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 9
+  },
+  {
+   "key": "device-phone",
+   "ver": "raw",
+   "tris": 940,
+   "want": 940,
+   "bytes": 27392,
+   "wantBytes": 27392,
+   "ext": [],
+   "ms": 1,
+   "dc": 11
+  },
+  {
+   "key": "device-phone",
+   "ver": "q",
+   "tris": 940,
+   "want": 940,
+   "bytes": 15536,
+   "wantBytes": 15536,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 11
+  },
+  {
+   "key": "device-phone",
+   "ver": "mo",
+   "tris": 940,
+   "want": 940,
+   "bytes": 11296,
+   "wantBytes": 11296,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 11
+  },
+  {
+   "key": "scene-cockpit",
+   "ver": "raw",
+   "tris": 3636,
+   "want": 3636,
+   "bytes": 107248,
+   "wantBytes": 107248,
+   "ext": [],
+   "ms": 1,
+   "dc": 41
+  },
+  {
+   "key": "scene-cockpit",
+   "ver": "q",
+   "tris": 3636,
+   "want": 3636,
+   "bytes": 60396,
+   "wantBytes": 60396,
+   "ext": [
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 41
+  },
+  {
+   "key": "scene-cockpit",
+   "ver": "mo",
+   "tris": 3636,
+   "want": 3636,
+   "bytes": 44220,
+   "wantBytes": 44220,
+   "ext": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+   ],
+   "ms": 1,
+   "dc": 41
+  }
+ ],
+ "downloads": [
+  {
+   "v": "q",
+   "name": "scene-cockpit-q.glb",
+   "bytes": 60396,
+   "ok": true,
+   "magic": "glTF"
+  },
+  {
+   "v": "mo",
+   "name": "scene-cockpit-mo.glb",
+   "bytes": 44220,
+   "ok": true,
+   "magic": "glTF"
+  },
+  {
+   "v": "raw",
+   "name": "scene-cockpit.glb",
+   "bytes": 107248,
+   "ok": true,
+   "magic": "glTF"
+  }
+ ],
+ "gates": [
+  [
+   "icon-chip",
+   5,
+   0
+  ],
+  [
+   "icon-spark",
+   5,
+   0
+  ],
+  [
+   "icon-shield",
+   5,
+   0
+  ],
+  [
+   "icon-battery",
+   5,
+   0
+  ],
+  [
+   "icon-signal",
+   5,
+   0
+  ],
+  [
+   "geo-stack",
+   5,
+   0
+  ],
+  [
+   "device-phone",
+   5,
+   0
+  ],
+  [
+   "scene-cockpit",
+   5,
+   0
+  ]
+ ],
+ "modelViewer": {
+  "loaded": true,
+  "err": null,
+  "ver": "defined",
+  "loadedProp": true
+ },
+ "axeIds": []
+}

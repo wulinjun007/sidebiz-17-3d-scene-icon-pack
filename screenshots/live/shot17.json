@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-17T00:16:34.929Z",
+ "base": "https://wulinjun007.github.io/sidebiz-17-3d-scene-icon-pack/",
+ "total": 12,
+ "passed": 12,
+ "checks": [
+  {
+   "name": "无脚本错误",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "无 4xx/5xx 资源",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "全部图片加载（含 8 张缩略图、20 张仓库图）",
+   "pass": true,
+   "info": "32 张；[]"
+  },
+  {
+   "name": "AI 图都标注「AI 生成」，渲染图注明不是 AI 图",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "#verify 只有一处且在最后",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "目录锚点都存在",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "20 张仓库图",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "页面上 5 轮迭代",
+   "pass": true,
+   "info": "5"
+  },
+  {
+   "name": "套话扫描（迭代记录除外）",
+   "pass": true,
+   "info": "[]"
+  },
+  {
+   "name": "价格标「假设」、阈值标「建议值」",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "Spline 标为受限",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "手机无横向溢出",
+   "pass": true,
+   "info": "390"
+  }
+ ]
+}

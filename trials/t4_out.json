@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T00:12:41.003Z",
+ "at": "2026-12-17T00:17:19.318Z",
  "base": "http://127.0.0.1:8917/",
  "summary": {
   "checks": 18,
@@ -17,7 +17,7 @@
   {
    "name": "WebGL 预览台初始化并加载默认资产",
    "pass": true,
-   "info": "{\"key\":\"icon-chip\",\"ver\":\"q\",\"tris\":2216,\"verts\":1445,\"meshes\":18,\"materials\":[\"mat_accent\",\"mat_base\",\"mat_dark\"],\"bytes\":17460,\"parseMs\":6,\"drawCalls\":20,\"size\":[2.2,0.38,2.2],\"ext\":[\"KHR_mesh_quantization\"]}"
+   "info": "{\"key\":\"icon-chip\",\"ver\":\"q\",\"tris\":2216,\"verts\":1445,\"meshes\":18,\"materials\":[\"mat_accent\",\"mat_base\",\"mat_dark\"],\"bytes\":17460,\"parseMs\":5,\"drawCalls\":20,\"size\":[2.2,0.38,2.2],\"ext\":[\"KHR_mesh_quantization\"]}"
   },
   {
    "name": "24 次加载：面数、字节数与清单一致",
@@ -32,7 +32,7 @@
   {
    "name": "画布有内容（非空白）",
    "pass": true,
-   "info": "{\"mean\":226.25769927536234,\"colors\":39}"
+   "info": "{\"mean\":226.25611413043478,\"colors\":38}"
   },
   {
    "name": "切到「座舱夜间」画面明显变暗",
@@ -57,7 +57,7 @@
   {
    "name": "键盘方向键旋转视角（画面变化）",
    "pass": true,
-   "info": "226.32 → 228.95"
+   "info": "226.31 → 228.95"
   },
   {
    "name": "下载 3 个版本 GLB：SHA-256 与清单一致，页面也显示一致",
@@ -203,7 +203,7 @@
    "ext": [
     "KHR_mesh_quantization"
    ],
-   "ms": 1,
+   "ms": 2,
    "dc": 5
   },
   {
@@ -380,7 +380,7 @@
    "bytes": 107248,
    "wantBytes": 107248,
    "ext": [],
-   "ms": 2,
+   "ms": 1,
    "dc": 41
   },
   {
@@ -407,7 +407,7 @@
     "EXT_meshopt_compression",
     "KHR_mesh_quantization"
    ],
-   "ms": 1,
+   "ms": 2,
    "dc": 41
   }
  ],
